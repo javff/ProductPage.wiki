@@ -43,6 +43,37 @@ struct ContentView: View {
 }
 ```
 
-### Change state (WIP)
+### Change state
 
+change the state property to see the changes updated automatically.
 
+<img src="https://user-images.githubusercontent.com/18092648/147788280-1944c2b9-ab8f-42cb-8bcf-11377d1a7b23.gif" width="400" height="800" />
+
+```
+struct ButtonsPage: View {
+    ....
+    @State var isLoading = false
+    ...
+
+   var body: some View {
+     VStack(spacing: 20) {
+         HStack {
+             Toggle(isOn: $isLoading) {
+                  Text("Show Loading")
+              }.onChange(of: isLoading) { newValue in
+                 let newState: ButtonState = isLoading ? .loading : .idle
+                  buttonState = newState
+              }
+          }
+          .padding()
+                
+           HStack(spacing: 5) {
+             JJUIButton(text: "Primary",
+                        icon: nil,
+                        configuration: .init(size: .large, type: .primary),
+                        state: $buttonState
+                    ) { }
+            }
+         }
+  }
+```
