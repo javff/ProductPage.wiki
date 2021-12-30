@@ -2,7 +2,7 @@
 
 This UIComponents represent a button with standard look and feel. 
 
-<img src="https://user-images.githubusercontent.com/18092648/147785806-84e09eff-954e-4134-98aa-bb7cc88b1865.png" width="200" height="400" />
+<img src="https://user-images.githubusercontent.com/18092648/147787489-82700a25-878c-43c1-9171-d2ba44126f02.png" width="400" height="800" />
 
 ### Basic Example
 
