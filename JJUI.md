@@ -1,5 +1,5 @@
 # JJUI
-This example uses JJUI. JJUI is a package included in this project that provides UIComponents.
+JUI is a package included in this project that provides UIComponents.
 
 ## Components
 
